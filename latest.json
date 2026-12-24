@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "download_url": "https://github.com/YOUR-USERNAME/FlightDeck-Connect/releases/download/v1.1.1/FlightDeckConnect-update.zip",
-  "sha256": "REPLACE_WITH_64_CHARACTER_SHA256_HASH",
-  "release_notes": "First FlightDeck Connect automatic update."
+  "download_url": "https://github.com/RAFSkyForce/FlightDeck-Connect/releases/download/v1.1.1/FlightDeckConnect-update.zip",
+  "sha256": "941AF1343FBE276B2EFCC5D9F21595942C8F760A2898EF6BD0AAC1CDF49E826E",
+  "release_notes": "First FlightDeck Connect automatic update release."
 }
